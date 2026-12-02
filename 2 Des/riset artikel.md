@@ -1,4 +1,4 @@
-Bagaimana Konfigurasi RIP v2 untuk Menghubungkan Beberapa Jaringan Menggunakan Cisco Packet Tracer?
+# Bagaimana Konfigurasi RIP v2 untuk Menghubungkan Beberapa Jaringan Menggunakan Cisco Packet Tracer?
 
 RIP v2 (Routing Information Protocol versi 2) adalah protokol routing dinamis bertipe distance vector yang digunakan router untuk saling bertukar informasi jaringan secara otomatis. Dengan RIP v2, setiap router dapat mengenali jaringan yang tidak terhubung langsung dengannya tanpa harus mengatur rute secara manual satu per satu. Berbeda dengan versi sebelumnya, RIP v2 membawa informasi subnet mask pada setiap pembaruan sehingga mendukung VLSM, dan mengirim pembaruan melalui multicast.
 
